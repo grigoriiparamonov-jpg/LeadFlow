@@ -1,5 +1,6 @@
+
 type SidebarProps = {
-  active: "overview" | "leads" | "clients" | "analytics";
+  active: "overview" | "leads" | "clients" | "analytics" | "team";
 };
 
 const navigation = [
@@ -7,6 +8,7 @@ const navigation = [
   { icon: "▤", label: "Заявки", href: "/leads", id: "leads" },
   { icon: "♙", label: "Клиенты", href: "/clients", id: "clients" },
   { icon: "▥", label: "Аналитика", href: "/analytics", id: "analytics" },
+  { icon: "♧", label: "Команда", href: "/team", id: "team" },
 ] as const;
 
 export default function Sidebar({ active }: SidebarProps) {
@@ -27,7 +29,9 @@ export default function Sidebar({ active }: SidebarProps) {
 
         <div className="mb-8 rounded-xl bg-white/10 px-4 py-3">
           <p className="text-sm font-semibold">Моя компания</p>
-          <p className="mt-1 text-xs text-slate-400">Рабочее пространство</p>
+          <p className="mt-1 text-xs text-slate-400">
+            Рабочее пространство
+          </p>
         </div>
 
         <p className="mb-3 px-3 text-xs font-semibold uppercase tracking-wider text-slate-400">
